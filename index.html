@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafael Cornitte — Économie, data et outils numériques</title>
+  <meta name="description" content="Étudiant en L3 d'économie à Montpellier, je crée des tableaux de bord, nettoie des données et réalise des sites vitrines pour les TPE et indépendants.">
+  <meta name="author" content="Rafael Cornitte">
+  <link rel="canonical" href="https://rafaelcornitte.fr/">
+  <meta property="og:title" content="Rafael Cornitte — Économie, data et outils numériques">
+  <meta property="og:description" content="Étudiant en économie à Montpellier : analyse de données, tableaux de bord et sites vitrines pour les TPE.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rafaelcornitte.fr/">
+  <meta name="theme-color" content="#1f5c4a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#accueil">Rafael Cornitte</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#a-propos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#services">Services</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#passions">Passions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ ACCUEIL ============ -->
+  <section class="hero" id="accueil">
+    <div class="wrap">
+      <p class="eyebrow">Économie · Data · Outils numériques</p>
+      <h1>Je transforme des données brutes en décisions claires.</h1>
+      <p class="lead">Étudiant en troisième année de licence d'économie à l'Université de Montpellier, je me destine à l'analyse de données appliquée à la finance. En parallèle, j'aide les TPE et les indépendants à y voir plus clair dans leurs chiffres et à exister en ligne.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+        <a class="btn btn-ghost" href="#services">Mes services</a>
+      </div>
+      <ul class="hero-tags" aria-label="En bref">
+        <li>L3 Économie, Montpellier</li>
+        <li>Objectif : master en finance quantitative et data</li>
+        <li>Micro-entrepreneur</li>
+        <li>Basé à Montpellier</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ À PROPOS ============ -->
+  <section id="a-propos">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">À propos</p>
+        <h2>Un économiste qui aime mettre les mains dans la technique</h2>
+        <p>L'économie m'a appris à poser les bonnes questions : qu'est-ce qui fait varier un résultat, qu'est-ce qui relève du hasard, quelle décision est la meilleure sous contrainte. L'informatique me donne les outils pour y répondre avec des données réelles.</p>
+        <p>Depuis le lycée (spécialités NSI et SES, mathématiques complémentaires), je construis mes propres outils : un serveur à la maison, des capteurs connectés, une application de révision. Chaque projet part d'un problème concret de mon quotidien, et je vais jusqu'au bout : quelque chose qui fonctionne et que j'utilise vraiment.</p>
+        <p>Mon objectif : devenir data analyst en finance, en gardant ce qui fait ma différence, le raisonnement économique.</p>
+      </div>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Analyse et économie</h3>
+          <p>Économétrie, statistiques inférentielles, optimisation, théorie des jeux, macroéconomie de la croissance</p>
+        </div>
+        <div class="skill-group">
+          <h3>Données</h3>
+          <p>Excel (formules, tableaux croisés dynamiques, graphiques), nettoyage et mise en forme de données, tableaux de bord, Python (bases)</p>
+        </div>
+        <div class="skill-group">
+          <h3>Systèmes et web</h3>
+          <p>Linux (Debian), Docker, réseau privé Tailscale, Node-RED, MQTT, Arduino et ESP8266, HTML et CSS, sites statiques</p>
+        </div>
+        <div class="skill-group">
+          <h3>Gestion de projet</h3>
+          <p>Product Owner dans un studio de jeu vidéo de 5 personnes, administration et finances d'une équipe</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJETS ============ -->
+  <section id="projets">
+    <div class="wrap">
+      <p class="eyebrow">Projets</p>
+      <h2>Ce que j'ai construit</h2>
+      <p class="section-intro">Pour chaque projet : ce que c'est, ce que j'ai fait moi-même, et ce qu'il m'apporte.</p>
+
+      <div class="projects">
+
+        <article class="project featured">
+          <div class="project-head">
+            <h3>Serveur maison auto-hébergé</h3>
+            <span class="project-date">Depuis août 2026</span>
+          </div>
+          <p>Un ancien PC de lycée transformé en serveur personnel : mes services numériques, chez moi, sans abonnement ni publicité.</p>
+          <dl>
+            <div>
+              <dt>Ce que c'est</dt>
+              <dd>Un mini-PC (Celeron, 4 Go de RAM) sous Debian sans interface graphique, administré à distance en SSH, avec des services isolés dans des conteneurs Docker et accessibles uniquement via un réseau privé chiffré (Tailscale).</dd>
+            </div>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Installation du système, puis déploiement d'un serveur de musique, d'un cloud personnel, d'un gestionnaire de mots de passe en HTTPS, d'un bloqueur de publicités par DNS, de la supervision, des notifications et des mises à jour automatiques.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Ma musique et mes fichiers accessibles partout, mes mots de passe sous mon contrôle, moins de publicité, et une vraie compréhension de ce qui se passe derrière un service en ligne.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>Debian</li><li>Docker</li><li>Tailscale</li><li>Nextcloud</li><li>Vaultwarden</li><li>Pi-hole</li><li>Navidrome</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Suivi de l'humidité de ma chambre</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Un capteur connecté pour comprendre la condensation sur un mur, et la faire disparaître.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Câblage et programmation d'un capteur sur microcontrôleur, envoi des mesures au serveur, tableau de bord (humidité relative et absolue, point de rosée, comparaison avec la météo extérieure), alertes par notification sur seuils et en cas de capteur muet.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Plus de buée sur le mur depuis que j'aère au bon moment, avec l'effet de chaque aération mesuré en chiffres. Une démarche de data analyst à petite échelle : mesurer, comparer, décider.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>ESP8266</li><li>DHT22</li><li>MQTT</li><li>Node-RED</li><li>ntfy</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Application de révision auto-hébergée</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Une application de révision par répétition espacée, installable sur téléphone et utilisable hors ligne.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Cahier des charges, choix de conception et déploiement sur mon serveur. Le code a été écrit avec l'aide d'un assistant IA, puis relu, testé et mis en production par moi.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Mes révisions synchronisées entre téléphone et ordinateur, même sans connexion, et la preuve qu'on peut piloter une IA pour livrer un outil fiable quand on sait ce qu'on veut.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>PWA</li><li>Hors ligne</li><li>Docker</li><li>Synchronisation</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Studio de jeu vidéo indépendant</h3>
+            <span class="project-date">Co-fondateur</span>
+          </div>
+          <p>Un studio de cinq personnes, organisé en gouvernance horizontale.</p>
+          <dl>
+            <div>
+              <dt>Mon rôle</dt>
+              <dd>Product Owner : je priorise ce qui doit être fait et je fais le lien entre la vision du jeu et le travail de l'équipe. Je gère aussi l'administratif et les finances.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Apprendre à décider à plusieurs, à tenir un budget et à transformer des idées en tâches concrètes.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>Gestion de projet</li><li>Agilité</li><li>Finances</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Ce site</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Un site statique, rapide et sans traceur, hébergé gratuitement sur GitHub Pages avec mon propre nom de domaine.</p>
+          <dl>
+            <div>
+              <dt>Pourquoi ce choix</dt>
+              <dd>C'est l'approche que je propose à mes clients : un site simple, sûr, qui ne demande presque aucune maintenance et ne coûte que le nom de domaine.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+        </article>
+
+      </div>
+
+      <p class="upcoming"><strong>En préparation :</strong> un agrégateur quotidien d'actualité économique et de données publiques (Insee, BCE, marchés), et un simulateur de trading fictif pour tester des stratégies sans argent réel.</p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">Services</p>
+      <h2>Ce que je peux faire pour vous</h2>
+      <p class="section-intro">Pour les TPE, artisans, commerçants, indépendants et associations. Des forfaits clairs plutôt qu'un tarif horaire : vous savez ce que vous payez avant de commencer.</p>
+
+      <div class="services">
+        <div class="service free">
+          <h3>Diagnostic</h3>
+          <p>30 minutes d'échange pour comprendre votre besoin, puis un devis précis.</p>
+          <span class="price">Gratuit</span>
+        </div>
+        <div class="service">
+          <h3>Nettoyage de données</h3>
+          <p>Un fichier trié, sans doublons ni erreurs, dans un format homogène et enfin exploitable.</p>
+          <span class="price">80 à 150 €</span>
+        </div>
+        <div class="service">
+          <h3>Tableau de bord</h3>
+          <p>5 à 8 indicateurs clés sur une source de données, avec un guide d'utilisation.</p>
+          <span class="price">100 à 200 €</span>
+        </div>
+        <div class="service">
+          <h3>Pack PME</h3>
+          <p>Données nettoyées, tableau de bord, guide pour la personne qui prendra le relais, et une analyse économique de vos chiffres.</p>
+          <span class="price">250 à 450 €</span>
+        </div>
+        <div class="service">
+          <h3>Automatisation</h3>
+          <p>Une tâche répétitive automatisée (formules, macros, scripts) pour vous faire gagner du temps chaque semaine.</p>
+          <span class="price">80 à 250 €, sur devis</span>
+        </div>
+        <div class="service">
+          <h3>Site vitrine</h3>
+          <p>1 à 5 pages, adapté au mobile, formulaire de contact, référencement de base, mise en ligne.</p>
+          <span class="price">250 à 450 €</span>
+        </div>
+        <div class="service">
+          <h3>Maintenance du site</h3>
+          <p>Mises à jour, sauvegardes, surveillance et une petite modification par mois. Sans engagement : un mois de préavis.</p>
+          <span class="price">15 à 25 € par mois</span>
+        </div>
+      </div>
+
+      <ul class="promises">
+        <li>Un devis signé avant tout travail, sans surprise</li>
+        <li>Deux séries de retouches incluses</li>
+        <li>Garantie de 30 jours contre les bugs</li>
+        <li>Vos données servent uniquement à la mission, puis sont supprimées</li>
+        <li>Votre site, votre nom de domaine et votre hébergement restent à votre nom</li>
+        <li>Vos questions sont toujours les bienvenues, avant, pendant et après</li>
+      </ul>
+
+      <p class="note">Tarifs de lancement. TVA non applicable, art. 293 B du CGI. Boutiques en ligne, systèmes de réservation et applications complexes : sur devis.</p>
+
+      <div class="actions" style="margin-top:28px">
+        <a class="btn btn-primary" href="mailto:rafaelcornitte@gmail.com?subject=Demande%20de%20diagnostic%20gratuit">Demander un diagnostic gratuit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARCOURS ============ -->
+  <section id="parcours">
+    <div class="wrap">
+      <p class="eyebrow">Parcours</p>
+      <h2>Formation et expériences</h2>
+
+      <div class="timeline-grid">
+        <div>
+          <h3>Formation</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">2026 – 2027</span>
+              <span class="what">Licence d'économie, 3e année</span>
+              <span class="where">Université de Montpellier</span>
+              <p>Économétrie, optimisation, théorie des jeux, croissance et transition. Options du second semestre : théorie des sondages et finance internationale.</p>
+            </li>
+            <li>
+              <span class="when">Objectif 2027</span>
+              <span class="what">Master en finance quantitative et data</span>
+              <span class="where">Université de Montpellier</span>
+            </li>
+            <li>
+              <span class="when">Baccalauréat</span>
+              <span class="what">Spécialités NSI et SES</span>
+              <span class="where">Option mathématiques complémentaires, section européenne anglais</span>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3>Expériences</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Depuis 2025</span>
+              <span class="what">Micro-entrepreneur</span>
+              <span class="where">Création de contenu vidéo, puis services numériques</span>
+              <p>Données, tableaux de bord et sites vitrines pour les petites structures.</p>
+            </li>
+            <li>
+              <span class="when">Co-fondateur</span>
+              <span class="what">Studio de jeu vidéo indépendant</span>
+              <span class="where">Product Owner, administration et finances</span>
+            </li>
+            <li>
+              <span class="when">Missions</span>
+              <span class="what">Missions audiovisuelles</span>
+              <span class="where">Intermittent du spectacle</span>
+            </li>
+            <li>
+              <span class="when">Association</span>
+              <span class="what">Membre de la FIMA</span>
+              <span class="where">Finance et Investissement Montpellier</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Dépose ton CV au format PDF dans le dossier sous le nom cv.pdf pour activer ce lien -->
+      <p class="cv-link"><a class="btn btn-ghost" href="cv.pdf" download>Télécharger mon CV (PDF)</a></p>
+    </div>
+  </section>
+
+  <!-- ============ PASSIONS ============ -->
+  <section id="passions">
+    <div class="wrap">
+      <p class="eyebrow">Passions</p>
+      <h2>En dehors des chiffres</h2>
+      <p class="section-intro">Ce qui m'occupe quand je ne suis ni en cours ni devant un écran, et qui nourrit souvent mes projets.</p>
+      <div class="passions">
+        <div class="passion">
+          <h3>Pêche</h3>
+          <p>En mer et sur la côte méditerranéenne. Lire les marées, le vent et les spots, c'est déjà de l'analyse de données.</p>
+        </div>
+        <div class="passion">
+          <h3>Randonnée et bivouac</h3>
+          <p>Ancien scout, j'aime partir léger et dormir dehors. Une bonne école d'autonomie et d'organisation.</p>
+        </div>
+        <div class="passion">
+          <h3>Champignons et compost</h3>
+          <p>Culture de champignons et lombricompostage à la maison : du vivant, de la patience et beaucoup d'essais.</p>
+        </div>
+        <div class="passion">
+          <h3>Domotique et électronique</h3>
+          <p>Capteurs, microcontrôleurs et automatisations pour mieux vivre chez soi, en consommant moins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Parlons de votre projet</h2>
+      <p class="lead">Une question, un besoin, ou simplement une idée encore floue ? Écrivez-moi : il n'y a pas de question bête, et je réponds sous 72 heures ouvrées.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:rafaelcornitte@gmail.com">rafaelcornitte@gmail.com</a>
+        <!-- Décommente et complète ces liens quand tes profils sont prêts :
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/TON-PROFIL/" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/TON-PSEUDO" rel="noopener">GitHub</a>
+        -->
+      </div>
+      <p class="contact-small">Recruteurs : mon CV est disponible <a href="cv.pdf" download>ici</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Rafael Cornitte · Montpellier</span>
+    <span><a href="mentions-legales.html">Mentions légales</a> · Aucun cookie, aucun traceur</span>
+  </div>
+</footer>
+
+<script>
+  // Menu mobile
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', false);
+  }));
+  // Année automatique dans le pied de page
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
