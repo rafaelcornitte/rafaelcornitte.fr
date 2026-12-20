@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets — Rafael Cornitte</title>
+  <meta name="description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision et ce site.">
+  <meta name="author" content="Rafael Cornitte">
+  <link rel="canonical" href="https://rafaelcornitte.fr/projets">
+  <meta property="og:title" content="Projets — Rafael Cornitte">
+  <meta property="og:description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision et ce site.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rafaelcornitte.fr/projets">
+  <meta name="theme-color" content="#1f5c4a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Rafael Cornitte</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#a-propos">À propos</a>
+      <a href="/projets" aria-current="page">Projets</a>
+      <a href="/services">Services</a>
+      <a href="/parcours">Parcours</a>
+      <a href="/passions">Passions</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ PROJETS ============ -->
+  <section id="projets">
+    <div class="wrap">
+      <p class="eyebrow">Projets</p>
+      <h1 class="page-title">Ce que j'ai construit</h1>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Serveur maison auto-hébergé</h3>
+            <span class="project-date">Depuis août 2026</span>
+          </div>
+          <p>Un ancien PC de lycée transformé en serveur personnel : mes services numériques, chez moi, sans abonnement ni publicité.</p>
+          <dl>
+            <div>
+              <dt>Ce que c'est</dt>
+              <dd>Un mini-PC sous Debian sans interface graphique, administré à distance, avec chaque service isolé dans un conteneur Docker et accessible uniquement via un réseau privé chiffré (Tailscale).</dd>
+            </div>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Installation du système, puis mise en place d'un serveur de musique, d'un cloud personnel, d'un gestionnaire de mots de passe, d'un bloqueur de publicités, de la supervision, des notifications et des mises à jour automatiques.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Un assistant IA m'a guidé pour les commandes, la configuration et le dépannage. L'installation et les choix sont les miens.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Ma musique et mes fichiers accessibles partout, mes mots de passe sous mon contrôle, moins de publicité.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>Debian</li><li>Docker</li><li>Tailscale</li><li>Nextcloud</li><li>Vaultwarden</li><li>Pi-hole</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Suivi de l'humidité de ma chambre</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Un capteur connecté pour comprendre la condensation sur un mur, et la faire disparaître.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Câblage et programmation d'un capteur sur microcontrôleur, envoi des mesures au serveur, tableau de bord (humidité relative et absolue, point de rosée, comparaison avec la météo extérieure), alertes en cas de seuil dépassé ou de capteur muet.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Code et flux de données écrits en grande partie avec un assistant IA. J'ai écrit moi-même une première version du flux météo, corrigée ensuite avec l'IA.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Plus de buée sur le mur depuis que j'aère au bon moment, avec l'effet de chaque aération mesuré en chiffres.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>ESP8266</li><li>DHT22</li><li>MQTT</li><li>Node-RED</li><li>ntfy</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Application de révision auto-hébergée</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Une application de révision par répétition espacée, installable sur téléphone et utilisable hors ligne.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Cahier des charges, choix de conception et déploiement sur mon serveur.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Code écrit avec un assistant IA, puis relu, testé et mis en production par moi.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Mes révisions synchronisées entre téléphone et ordinateur, même sans connexion.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>PWA</li><li>Hors ligne</li><li>Docker</li><li>Synchronisation</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Ce site</h3>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p>Un site statique, rapide et sans traceur, hébergé gratuitement sur GitHub Pages avec mon propre nom de domaine.</p>
+          <dl>
+            <div>
+              <dt>Pourquoi ce choix</dt>
+              <dd>C'est l'approche que je propose à mes clients : un site simple, sûr, qui ne demande presque aucune maintenance et ne coûte que le nom de domaine.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Conçu avec un assistant IA à partir de mes consignes (contenu, structure, style), puis relu et corrigé par moi.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+        </article>
+
+      </div>
+
+      <p class="upcoming"><strong>En préparation :</strong> un agrégateur quotidien d'actualité économique et de données publiques (Insee, BCE, marchés), et un simulateur de trading fictif pour tester des stratégies sans argent réel.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Rafael Cornitte · Montpellier</span>
+    <span><a href="/mentions-legales">Mentions légales</a> · Aucun cookie, aucun traceur</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
