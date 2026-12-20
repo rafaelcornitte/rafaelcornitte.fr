@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Passions — Rafael Cornitte</title>
-  <meta name="description" content="Pêche, randonnée et bivouac, champignons et compost, domotique et électronique.">
+  <meta name="description" content="Pêche, randonnée et bivouac, agriculture urbaine, domotique et électronique, batterie et musique.">
   <meta name="author" content="Rafael Cornitte">
   <link rel="canonical" href="https://rafaelcornitte.fr/passions">
   <meta property="og:title" content="Passions — Rafael Cornitte">
-  <meta property="og:description" content="Pêche, randonnée et bivouac, champignons et compost, domotique et électronique.">
+  <meta property="og:description" content="Pêche, randonnée et bivouac, agriculture urbaine, domotique et électronique, batterie et musique.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rafaelcornitte.fr/passions">
   <meta name="theme-color" content="#1f5c4a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
@@ -35,27 +35,94 @@
 <main>
 
   <!-- ============ PASSIONS ============ -->
-  <section id="passions">
+  <div class="wrap passions-head">
+    <p class="eyebrow">Passions</p>
+    <h1 class="page-title">En dehors des chiffres</h1>
+  </div>
+
+  <section class="passion" id="peche">
     <div class="wrap">
-      <p class="eyebrow">Passions</p>
-      <h1 class="page-title">En dehors des chiffres</h1>
-      <div class="passions">
-        <div class="passion">
-          <h3>Pêche</h3>
-          <p>En mer et sur la côte méditerranéenne : marées, vent et choix des spots.</p>
-        </div>
-        <div class="passion">
-          <h3>Randonnée et bivouac</h3>
-          <p>Ancien scout, j'aime partir léger et dormir dehors.</p>
-        </div>
-        <div class="passion">
-          <h3>Champignons et compost</h3>
-          <p>Culture de champignons et lombricompostage à la maison.</p>
-        </div>
-        <div class="passion">
-          <h3>Domotique et électronique</h3>
-          <p>Capteurs, microcontrôleurs et automatisations pour la maison.</p>
-        </div>
+      <div class="passion-text">
+        <h2>Pêche</h2>
+        <p>J'ai commencé tout petit : un peu plus d'un an en club de pêche en eau douce pendant le primaire, des sorties en mer avec mon père et un ami à lui, et la pêche à la truite avec mes deux grands-pères.</p>
+        <p>Aujourd'hui, je pêche surtout en mer, depuis le bord, souvent seul. C'est ma façon de me détendre au bord de l'eau, de prendre l'air et de profiter du calme.</p>
+      </div>
+      <div class="photos">
+        <figure>
+          <img src="images/peche-1.jpg" alt="Canne à pêche posée sur des rochers face à la mer, au coucher du soleil" width="1200" height="900" loading="lazy">
+          <figcaption>Une canne, la mer et le coucher du soleil.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/peche-2.jpg" alt="Mer calme à la tombée de la nuit, vue depuis les rochers" width="1200" height="900" loading="lazy">
+          <figcaption>La fin de session, quand le calme revient.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="passion" id="randonnee">
+    <div class="wrap passion-grid">
+      <div class="passion-text">
+        <h2>Randonnée et bivouac</h2>
+        <p>J'aime ça pour deux raisons. La première, c'est le défi sportif : par exemple, une boucle de 30 km en 30 heures avec un sac de 15 kg.</p>
+        <p>La seconde, c'est de profiter de la nature et du paysage : deux jours au calme, seul ou avec un ou plusieurs amis.</p>
+        <p>Je suis aussi ancien scout.</p>
+      </div>
+      <div class="photos">
+        <figure>
+          <img src="images/scout.jpg" alt="Rafael en chemise scoute et foulard rouge, une popote à la main" width="1200" height="800" loading="lazy">
+          <figcaption>Pause repas, du temps des scouts.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="passion" id="agriculture-urbaine">
+    <div class="wrap passion-grid">
+      <div class="passion-text">
+        <h2>Agriculture urbaine</h2>
+        <p>J'ai installé chez moi un lombricompost : un compost froid, en intérieur, où des vers transforment les déchets.</p>
+        <p>J'ai aussi tenté la culture de champignons (la myciculture). Le premier essai est raté, mais je compte bien retenter.</p>
+        <p>Plus largement, je m'intéresse à la culture en intérieur, et surtout à l'aquaponie, qui réunirait la culture et les poissons. Je n'ai pas la place de m'y mettre chez moi pour l'instant.</p>
+      </div>
+      <div class="photos">
+        <figure>
+          <img src="images/lombricompost.jpg" alt="Lombricompost vu de près : carton déchiré, épluchures et un peu de moisissure" width="1200" height="900" loading="lazy">
+          <figcaption>Mon lombricompost : un peu de moisissure, rien de grave.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="passion" id="domotique">
+    <div class="wrap passion-grid">
+      <div class="passion-text">
+        <h2>Domotique et électronique</h2>
+        <p>J'aime créer des choses utiles et automatiser les tâches répétitives.</p>
+        <p>Ça me sert aussi à compenser mes oublis : une lampe horticole programmée éclaire mon terrarium 9 heures par jour, sans que j'aie à l'allumer ni à l'éteindre.</p>
+        <p>Mon capteur d'humidité vient de là aussi : je le présente sur la page <a href="/projets">Projets</a>.</p>
+      </div>
+      <div class="photos">
+        <figure>
+          <a href="images/automatisation.jpg"><img src="images/automatisation.jpg" alt="Schéma Node-RED reliant un capteur et la météo à des graphiques, des alertes et des rappels" width="1500" height="818" loading="lazy"></a>
+          <figcaption>Mes automatisations dans Node-RED : mesures, alertes et rappels.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="passion" id="musique">
+    <div class="wrap passion-grid">
+      <div class="passion-text">
+        <h2>Batterie et musique</h2>
+        <p>J'ai pris des cours de batterie de la fin du primaire, vers le CM2, jusqu'au début du lycée environ.</p>
+        <p>La musique a une place importante dans ma vie, en particulier le métal.</p>
+      </div>
+      <div class="photos">
+        <figure>
+          <a href="images/musique.jpg"><img src="images/musique.jpg" alt="Playlist métal ouverte dans le lecteur de musique Navidrome" width="1500" height="819" loading="lazy"></a>
+          <figcaption>Ma playlist métal, sur mon propre serveur de musique.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -69,6 +136,6 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="assets/script.js"></script>
 </body>
 </html>

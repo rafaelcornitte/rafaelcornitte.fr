@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projets — Rafael Cornitte</title>
-  <meta name="description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision et ce site.">
+  <meta name="description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision, ce site et game jams.">
   <meta name="author" content="Rafael Cornitte">
   <link rel="canonical" href="https://rafaelcornitte.fr/projets">
   <meta property="og:title" content="Projets — Rafael Cornitte">
-  <meta property="og:description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision et ce site.">
+  <meta property="og:description" content="Mes projets personnels : serveur maison auto-hébergé, capteur d'humidité connecté, application de révision, ce site et game jams.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rafaelcornitte.fr/projets">
   <meta name="theme-color" content="#1f5c4a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
@@ -48,6 +48,10 @@
             <span class="project-date">Depuis août 2026</span>
           </div>
           <p>Un ancien PC de lycée transformé en serveur personnel : mes services numériques, chez moi, sans abonnement ni publicité.</p>
+          <figure>
+            <a href="images/serveur.jpg"><img src="images/serveur.jpg" alt="Tableau de bord Beszel : courbes d'utilisation du processeur et de la mémoire du serveur" width="1500" height="819" loading="lazy"></a>
+            <figcaption>Suivi du serveur : processeur et mémoire, conteneur par conteneur.</figcaption>
+          </figure>
           <dl>
             <div>
               <dt>Ce que c'est</dt>
@@ -75,6 +79,14 @@
             <span class="project-date">Décembre 2026</span>
           </div>
           <p>Un capteur connecté pour comprendre la condensation sur un mur, et la faire disparaître.</p>
+          <figure>
+            <a href="images/humidite.jpg"><img src="images/humidite.jpg" alt="Courbes de température et d'humidité de la chambre, avec une chute nette de l'humidité relative au moment de l'aération" width="1500" height="770" loading="lazy"></a>
+            <figcaption>L'effet d'une aération, mesuré par le capteur.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/capteur.jpg" alt="Capteur DHT22 blanc posé à côté de trois fils de branchement" width="1200" height="900" loading="lazy">
+            <figcaption>Le capteur DHT22 et ses fils de branchement.</figcaption>
+          </figure>
           <dl>
             <div>
               <dt>Ce que j'ai fait</dt>
@@ -140,6 +152,65 @@
     </div>
   </section>
 
+  <!-- ============ GAME JAMS ============ -->
+  <section id="game-jams">
+    <div class="wrap">
+      <h2>Game jams</h2>
+      <p class="section-intro">Créer un jeu en équipe, en temps limité.</p>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Code Game Jam</h3>
+            <span class="project-date">Janvier 2026</span>
+          </div>
+          <p>Un jeu créé en deux jours et une nuit, à l'IUT de Montpellier, pour la 10e édition de l'événement.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Développeur dans une équipe de 6 (4 développeurs, 2 artistes), en C# avec Unity. J'avais un peu pratiqué les deux avant ; presque toute l'équipe les a appris pendant l'événement. J'ai aussi monté le trailer. Nous n'avons pas été sélectionnés pour la finale.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Un peu, surtout quand je bloquais ou pour qu'elle m'explique comment faire. Je voulais faire le plus possible moi-même.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>J'ai codé bien plus que je ne m'en croyais capable en arrivant. Une expérience fun et instructive.</dd>
+            </div>
+          </dl>
+          <p class="project-links"><a href="https://hum1.itch.io/cgj2026" rel="noopener">Voir le jeu (itch.io)</a> <a href="https://youtu.be/FcYI4omihKg" rel="noopener">Voir le trailer (YouTube)</a></p>
+          <ul class="stack"><li>C#</li><li>Unity</li><li>Travail en équipe</li><li>Montage vidéo</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Nuit de l'Info</h3>
+            <span class="project-date">Au lycée</span>
+          </div>
+          <p>Un jeu créé en une journée, d'environ 8 h à 20 h, sur un thème imposé.</p>
+          <dl>
+            <div>
+              <dt>Ce que j'ai fait</dt>
+              <dd>Un jeu en Python, en équipe avec des camarades de la spécialité NSI. L'événement était organisé dans le lycée et encadré par notre professeur.</dd>
+            </div>
+            <div>
+              <dt>Avec l'IA</dt>
+              <dd>Aucune.</dd>
+            </div>
+            <div>
+              <dt>Ce que ça m'apporte</dt>
+              <dd>Une belle expérience, et un premier pas qui m'a amené ensuite à faire la Code Game Jam.</dd>
+            </div>
+          </dl>
+          <ul class="stack"><li>Python</li><li>Travail en équipe</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -149,6 +220,6 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="assets/script.js"></script>
 </body>
 </html>
