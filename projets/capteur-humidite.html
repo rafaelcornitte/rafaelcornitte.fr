@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capteur d'humidité — Rafael Cornitte</title>
+  <meta name="description" content="L'histoire de mon capteur d'humidité connecté : prévu pour des champignons, il m'aide à comprendre la condensation sur un mur.">
+  <meta name="author" content="Rafael Cornitte">
+  <link rel="canonical" href="https://rafaelcornitte.fr/projets/capteur-humidite">
+  <meta property="og:title" content="Capteur d'humidité — Rafael Cornitte">
+  <meta property="og:description" content="L'histoire de mon capteur d'humidité connecté : prévu pour des champignons, il m'aide à comprendre la condensation sur un mur.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rafaelcornitte.fr/projets/capteur-humidite">
+  <meta name="theme-color" content="#1f5c4a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Rafael Cornitte</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#a-propos">À propos</a>
+      <a href="/projets" aria-current="true">Projets</a>
+      <a href="/services">Services</a>
+      <a href="/parcours">Parcours</a>
+      <a href="/passions">Passions</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <article class="wrap story">
+    <p class="back"><a href="/projets">← Tous les projets</a></p>
+    <p class="eyebrow">Projet · Depuis août 2026</p>
+    <h1 class="page-title">Capteur d'humidité</h1>
+
+    <dl class="brief">
+      <div><dt>Ce que c'est</dt><dd>Un capteur connecté qui mesure la température et l'humidité de ma chambre, avec un tableau de bord et des alertes.</dd></div>
+      <div><dt>Le point de départ</dt><dd>Préparer une culture de champignons, puis comprendre la condensation sur un mur.</dd></div>
+      <div><dt>Le résultat</dt><dd>La cause est trouvée et l'effet de chaque aération est mesuré. Mais aérer ne suffit pas : la suite sera un déshumidificateur.</dd></div>
+      <div><dt>Les outils</dt><dd>ESP8266, capteur DHT22, Arduino, MQTT, Node-RED, ntfy.</dd></div>
+    </dl>
+
+    <h2>L'histoire</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">Août 2026</span>
+        <h3 class="what">V1 : un capteur pour les champignons</h3>
+        <p>Je voulais cultiver des champignons comestibles chez moi, et vérifier d'abord la température et l'humidité de l'endroit prévu. Le projet est ensuite resté de côté quelques mois.</p>
+        <div class="photos">
+            <figure>
+              <img src="/images/capteur.jpg" alt="Capteur DHT22 blanc posé à côté de ses fils de branchement" width="1200" height="900" loading="lazy">
+              <figcaption>Le capteur DHT22 et ses fils de branchement.</figcaption>
+            </figure>
+        </div>
+      </li>
+      <li>
+        <span class="when">Novembre 2026</span>
+        <h3 class="what">V2 : enquête sur un mur humide</h3>
+        <p>De la condensation apparaît sur un mur de ma chambre. Le capteur traînait toujours sur mon bureau : je le rebranche, et je crée un tableau de bord pour suivre les mesures en continu.</p>
+        <p>Le constat : beaucoup d'humidité dans une pièce froide, à 14 °C, avec un point de rosée autour de 11 °C. C'est la température sous laquelle l'eau contenue dans l'air se dépose. Or ce mur est orienté au nord, presque toujours à l'ombre, donc encore plus froid que la pièce.</p>
+      </li>
+      <li>
+        <span class="when">Décembre 2026</span>
+        <h3 class="what">V2.5 : la météo et les alertes</h3>
+        <p>J'ajoute les données météo extérieures, grâce à une API gratuite, pour les comparer avec l'intérieur. Je reçois aussi une notification quand un seuil est dépassé.</p>
+        <p>J'ai alors joué sur deux facteurs : chauffer la pièce et l'aérer. Pendant une aération, le point de rosée est descendu jusqu'à environ 3 °C. En une semaine, avec 3 à 5 aérations de 10 minutes, l'humidité a eu tendance à baisser, malgré un rebond après chaque aération. Puis un jour de pluie a effacé presque tout ce progrès.</p>
+        <div class="photos">
+            <figure>
+              <a href="/images/humidite.jpg"><img src="/images/humidite.jpg" alt="Courbes de température et d'humidité, avec une chute nette de l'humidité relative au moment de l'aération" width="1500" height="770" loading="lazy"></a>
+              <figcaption>L'effet d'une aération, puis le rebond.</figcaption>
+            </figure>
+            <figure>
+              <a href="/images/automatisation.jpg"><img src="/images/automatisation.jpg" alt="Schéma Node-RED reliant le capteur et la météo à des graphiques et à des alertes" width="1500" height="818" loading="lazy"></a>
+              <figcaption>Le flux Node-RED : mesures, météo et alertes.</figcaption>
+            </figure>
+        </div>
+      </li>
+    </ol>
+
+    <h2>Avec l'IA</h2>
+    <div class="duo">
+      <div><h3>Ce qu'elle a fait</h3><p>Écrire une grande partie du code et des flux de données, et corriger mon flux météo.</p></div>
+      <div><h3>Ce que j'ai fait</h3><p>Le câblage, une première version du flux météo, puis les mesures et les essais dans la pièce.</p></div>
+    </div>
+
+    <h2>Ce que j'ai appris</h2>
+    <p>Comment se mesure l'humidité, et comment agir dessus. J'ai aussi appris à envoyer des données en Wi-Fi vers mon serveur avec Arduino, puis à les transformer avec Node-RED en graphiques lisibles et, si besoin, en notifications.</p>
+
+    <h2>Et ensuite</h2>
+    <p>Passer à une approche plus active : un déshumidificateur électrique, piloté par une prise connectée. L'idée est de partir d'un modèle simple et abordable et de le connecter moi-même, sauf si cela revient plus cher.</p>
+
+    <h2>Projets liés</h2>
+    <ul class="related">
+      <li><a href="/projets/serveur"><strong>Serveur maison</strong><span>Il reçoit les mesures et envoie les alertes.</span></a></li>
+      <li><a href="/passions#agriculture-urbaine"><strong>Agriculture urbaine</strong><span>Les champignons, à l'origine du projet.</span></a></li>
+    </ul>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Rafael Cornitte · Montpellier</span>
+    <span><a href="/mentions-legales">Mentions légales</a> · Aucun cookie, aucun traceur</span>
+  </div>
+</footer>
+
+<script src="/assets/script.js"></script>
+</body>
+</html>

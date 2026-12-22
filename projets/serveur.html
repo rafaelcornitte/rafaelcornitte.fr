@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serveur maison — Rafael Cornitte</title>
+  <meta name="description" content="L'histoire de mon serveur maison : un ancien PC de lycée devenu serveur de musique, cloud personnel et base de mes autres projets.">
+  <meta name="author" content="Rafael Cornitte">
+  <link rel="canonical" href="https://rafaelcornitte.fr/projets/serveur">
+  <meta property="og:title" content="Serveur maison — Rafael Cornitte">
+  <meta property="og:description" content="L'histoire de mon serveur maison : un ancien PC de lycée devenu serveur de musique, cloud personnel et base de mes autres projets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rafaelcornitte.fr/projets/serveur">
+  <meta name="theme-color" content="#1f5c4a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Rafael Cornitte</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#a-propos">À propos</a>
+      <a href="/projets" aria-current="true">Projets</a>
+      <a href="/services">Services</a>
+      <a href="/parcours">Parcours</a>
+      <a href="/passions">Passions</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <article class="wrap story">
+    <p class="back"><a href="/projets">← Tous les projets</a></p>
+    <p class="eyebrow">Projet · Depuis août 2026</p>
+    <h1 class="page-title">Serveur maison</h1>
+
+    <dl class="brief">
+      <div><dt>Ce que c'est</dt><dd>Un ancien PC de lycée transformé en serveur personnel, que j'administre à distance.</dd></div>
+      <div><dt>Le point de départ</dt><dd>L'envie d'écouter ma musique sans abonnement ni publicité.</dd></div>
+      <div><dt>Le résultat</dt><dd>Ma musique, mes fichiers et mes mots de passe accessibles partout, et une base pour mes autres projets.</dd></div>
+      <div><dt>Les outils</dt><dd>Debian, Docker, Tailscale, Navidrome, Nextcloud, Beszel, Node-RED.</dd></div>
+    </dl>
+
+    <h2>L'histoire</h2>
+    <p>Quand Spotify a augmenté ses prix, j'ai arrêté mon abonnement. Mais les publicités revenaient trop souvent, et toujours les mêmes. J'ai donc cherché une solution gratuite et légale.</p>
+    <p>J'avais déjà de la musique numérisée à partir d'albums que j'ai achetés. Et si j'hébergeais moi-même mon application de streaming ? Mon ancien PC de lycée pouvait servir de serveur.</p>
+
+    <ol class="timeline">
+      <li>
+        <span class="when">Août – septembre 2026</span>
+        <h3 class="what">V1 : les services de base</h3>
+        <p>Navidrome pour la musique, Nextcloud pour stocker mes fichiers sans payer d'abonnement, un gestionnaire de mots de passe, et Beszel pour surveiller l'état du serveur.</p>
+        <p>Le plus important, c'est Tailscale : ce réseau privé relie le tout et me permet d'y accéder de partout, depuis mon téléphone ou mon PC.</p>
+        <div class="photos">
+            <figure>
+              <a href="/images/serveur.jpg"><img src="/images/serveur.jpg" alt="Courbes d'utilisation du processeur et de la mémoire du serveur et de ses conteneurs" width="1500" height="639" loading="lazy"></a>
+              <figcaption>Suivi du serveur dans Beszel : processeur et mémoire.</figcaption>
+            </figure>
+        </div>
+      </li>
+      <li>
+        <span class="when">Novembre 2026</span>
+        <h3 class="what">Un capteur et des notifications</h3>
+        <p>Le serveur reçoit les mesures de mon <a href="/projets/capteur-humidite">capteur d'humidité</a>. Je découvre Node-RED, et je mets en place des notifications sur mon téléphone.</p>
+      </li>
+      <li>
+        <span class="when">18 décembre 2026</span>
+        <h3 class="what">Une première application maison</h3>
+        <p>Le serveur héberge maintenant mon <a href="/projets/app-revision">application de révision</a> et synchronise ma progression entre mes appareils.</p>
+      </li>
+    </ol>
+
+    <h2>Avec l'IA</h2>
+    <div class="duo">
+      <div><h3>Ce qu'elle a fait</h3><p>Me guider pour les commandes, la configuration et le dépannage.</p></div>
+      <div><h3>Ce que j'ai fait</h3><p>L'installation, et tous les choix : quels services, pour quel usage.</p></div>
+    </div>
+
+    <h2>Ce que j'ai appris</h2>
+    <p>Beaucoup de choses. J'ai redécouvert le bash, et appris à me servir de SSH, de Node-RED et d'Arduino. Je ne suis pas expert, mais je sais m'en servir avec l'aide de l'IA.</p>
+
+    <h2>Et ensuite</h2>
+    <p>J'ajoute petit à petit de nouveaux projets. J'espère passer un jour sur un vrai serveur, plus puissant, et surtout avoir une copie de mes données dans un autre lieu, pour les protéger.</p>
+
+    <h2>Ce qui tourne dessus</h2>
+    <ul class="related">
+      <li><a href="/projets/capteur-humidite"><strong>Capteur d'humidité</strong><span>Il envoie ses mesures au serveur, qui m'alerte.</span></a></li>
+      <li><a href="/projets/app-revision"><strong>Application de révision</strong><span>Hébergée et synchronisée par le serveur.</span></a></li>
+    </ul>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Rafael Cornitte · Montpellier</span>
+    <span><a href="/mentions-legales">Mentions légales</a> · Aucun cookie, aucun traceur</span>
+  </div>
+</footer>
+
+<script src="/assets/script.js"></script>
+</body>
+</html>

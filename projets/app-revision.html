@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application de révision — Rafael Cornitte</title>
+  <meta name="description" content="L'histoire de mon application de révision : du code de la route pour moi seul à une appli modulaire, à plusieurs profils.">
+  <meta name="author" content="Rafael Cornitte">
+  <link rel="canonical" href="https://rafaelcornitte.fr/projets/app-revision">
+  <meta property="og:title" content="Application de révision — Rafael Cornitte">
+  <meta property="og:description" content="L'histoire de mon application de révision : du code de la route pour moi seul à une appli modulaire, à plusieurs profils.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rafaelcornitte.fr/projets/app-revision">
+  <meta name="theme-color" content="#1f5c4a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5c4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f7f6f2' text-anchor='middle'%3ERC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Rafael Cornitte</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#a-propos">À propos</a>
+      <a href="/projets" aria-current="true">Projets</a>
+      <a href="/services">Services</a>
+      <a href="/parcours">Parcours</a>
+      <a href="/passions">Passions</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <article class="wrap story">
+    <p class="back"><a href="/projets">← Tous les projets</a></p>
+    <p class="eyebrow">Projet · Décembre 2026</p>
+    <h1 class="page-title">Application de révision</h1>
+
+    <dl class="brief">
+      <div><dt>Ce que c'est</dt><dd>Une application de révision par répétition espacée, installable sur téléphone et utilisable hors ligne.</dd></div>
+      <div><dt>Le point de départ</dt><dd>Réviser le code de la route sans payer ni dépendre d'un site.</dd></div>
+      <div><dt>Le résultat</dt><dd>Une appli à plusieurs sujets et plusieurs profils, synchronisée entre téléphone et ordinateur.</dd></div>
+      <div><dt>Les outils</dt><dd>PWA (application web installable), Docker, mon serveur maison.</dd></div>
+    </dl>
+
+    <h2>L'histoire</h2>
+    <p>Je voulais travailler le code de la route par moi-même. J'ai d'abord pensé à un paquet de cartes Anki, mais Anki n'est pas pratique pour cet usage précis. J'ai donc voulu créer un outil temporaire, mieux adapté.</p>
+
+    <ol class="timeline">
+      <li>
+        <span class="when">18 décembre 2026</span>
+        <h3 class="what">V1 : le code de la route, pour moi seul</h3>
+        <p>L'appli fonctionne hors ligne, et se synchronise toute seule entre mes appareils dès qu'elle retrouve internet.</p>
+        <div class="photos">
+            <figure>
+              <a href="/images/revision.jpg"><img src="/images/revision.jpg" alt="Question de code de la route sur une priorité à un carrefour, avec quatre réponses possibles" width="1500" height="842" loading="lazy"></a>
+              <figcaption>Une question de code de la route.</figcaption>
+            </figure>
+        </div>
+      </li>
+      <li>
+        <span class="when">22 décembre 2026</span>
+        <h3 class="what">V2 : le coréen arrive</h3>
+        <p>J'ajoute le coréen, et l'appli se divise en plusieurs sujets, avec une révision du jour commune.</p>
+        <div class="photos">
+            <figure>
+              <a href="/images/revision-accueil.jpg"><img src="/images/revision-accueil.jpg" alt="Accueil de l'application avec deux sujets : code de la route et coréen" width="885" height="285" loading="lazy"></a>
+              <figcaption>L'accueil, avec les deux sujets.</figcaption>
+            </figure>
+            <figure>
+              <a href="/images/revision-coreen.jpg"><img src="/images/revision-coreen.jpg" alt="Page du coréen : statistiques, exercices et premières leçons de hangeul" width="850" height="645" loading="lazy"></a>
+              <figcaption>Le coréen, leçon par leçon.</figcaption>
+            </figure>
+        </div>
+      </li>
+      <li>
+        <span class="when">22 décembre 2026</span>
+        <h3 class="what">V3 : modulaire, et à plusieurs</h3>
+        <p>Un simple bouton permet d'importer de nouveaux paquets de cartes, comme sur Anki.</p>
+        <p>Chacun a aussi son profil et sa progression, et choisit ses sujets. Par exemple, une autre personne, qui a déjà le permis, n'a gardé que le coréen.</p>
+        <div class="photos">
+            <figure>
+              <a href="/images/revision-modules.jpg"><img src="/images/revision-modules.jpg" alt="Réglage des modules : code de la route et coréen, à cocher ou décocher" width="850" height="190" loading="lazy"></a>
+              <figcaption>Chaque profil choisit ses sujets.</figcaption>
+            </figure>
+            <figure>
+              <a href="/images/revision-import.jpg"><img src="/images/revision-import.jpg" alt="Bouton d'import d'un paquet de cartes" width="850" height="180" loading="lazy"></a>
+              <figcaption>L'import d'un paquet de cartes.</figcaption>
+            </figure>
+        </div>
+      </li>
+    </ol>
+
+    <h2>Avec l'IA</h2>
+    <div class="duo">
+      <div><h3>Ce qu'elle a fait</h3><p>Écrire le code.</p></div>
+      <div><h3>Ce que j'ai fait</h3><p>Le cahier des charges et les choix de conception, puis la relecture, les tests et la mise en service sur mon serveur.</p></div>
+    </div>
+
+    <h2>Ce que j'ai appris</h2>
+    <p>J'ai découvert les PWA (Progressive Web Apps) : des sites qui s'installent et s'utilisent comme une application. Je trouve ça vraiment intéressant, et pratique pour un usage personnel.</p>
+
+    <h2>Et ensuite</h2>
+    <p>J'espère remplacer entièrement Anki pour mes révisions quotidiennes, et ajouter toutes sortes d'exercices, comme du calcul mental ou de la culture générale, pour en faire un outil ludique de tous les jours.</p>
+
+    <h2>Projet lié</h2>
+    <ul class="related">
+      <li><a href="/projets/serveur"><strong>Serveur maison</strong><span>Il héberge l'appli et la synchronisation.</span></a></li>
+    </ul>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Rafael Cornitte · Montpellier</span>
+    <span><a href="/mentions-legales">Mentions légales</a> · Aucun cookie, aucun traceur</span>
+  </div>
+</footer>
+
+<script src="/assets/script.js"></script>
+</body>
+</html>

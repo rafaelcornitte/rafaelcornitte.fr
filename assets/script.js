@@ -31,7 +31,7 @@ if (copyBtn && navigator.clipboard) {
 }
 
 // Images agrandies par-dessus la page (fermeture : bouton, Échap ou clic à côté)
-const zoomLinks = document.querySelectorAll('figure a[href^="images/"]');
+const zoomLinks = document.querySelectorAll('figure a[href*="images/"]');
 if (zoomLinks.length && window.HTMLDialogElement) {
   const viewer = document.createElement('dialog');
   viewer.className = 'viewer';
